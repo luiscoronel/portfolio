@@ -1,12 +1,8 @@
-# Reactfolio V1.2 👩🏽‍🚀
+# Portfolio
 
-Reactfolio is a modern and customizable personal portfolio web template built using the popular React library. It provides an easy way for developers, designers, and creatives to showcase their work, skills, and achievements in a professiona and visually appealing way. With its responsive design and clean code, Reactfolio can be easily tailored to suit individual needs and preferences, making it an ideal choice for anyone looking to create a stunning online portfolio.
+Portfolio es una plantilla web moderna y personalizable para portafolios personales, creada con la popular biblioteca React. Ofrece a desarrolladores, diseñadores y creativos una forma sencilla de mostrar su trabajo, habilidades y logros de manera profesional y visualmente atractiva. Gracias a su diseño adaptable y código limpio, Reactfolio se ajusta fácilmente a las necesidades y preferencias individuales, convirtiéndose en la opción ideal para quienes buscan crear un portafolio online impactante.
 
-<center>
-<img src="https://cdn.tharindu.dev/reactfolio.jpg" alt="Reactfolio" />
-</center>
-
-Live demo here: <a href="https://reactfolio.tharindu.dev/" target="_blank">reactfolio.tharindu.dev</a>
+Live demo here: <a href="" target="_blank">En proceso de construccion</a>
 
 -   [Features](#-features)
 -   [Getting started](#-getting-started)
@@ -18,18 +14,18 @@ Live demo here: <a href="https://reactfolio.tharindu.dev/" target="_blank">react
 -   [FAQ](#-faq)
 -   [Contribution](#-contribution)
 
-## 📙 Features
+## 📙 Caracteristicas
 
--   📖 Multi-Page Layout
-    -   Home
-    -   About
-    -   Projects
-    -   Articles
-    -   Contact
--   📱 Fully Responsive
--   🛠 Easy configurations
+-   📖 Diseño de páginas
+    -   Inicio
+    -   Sobre mi
+    -   Proyectos
+    -   Articulos
+    -   Contactos
+-   📱 Diseño adaptable
+-   🛠 Configuración sensilla
 
-## 📚 Getting started
+## 📚 Empezando
 
 Clone down this repository. You will need `NodeJS` and `git` installed globally on your machine.
 
