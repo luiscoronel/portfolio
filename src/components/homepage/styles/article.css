@@ -1,10 +1,10 @@
-@import "../../../data/styles.css";
+/* @import "../../../data/styles.css";
 
 .homepage-article {
 	width: 90%;
 	mix-blend-mode: normal;
 	border-radius: 20px;
-	opacity: 0.8;
+	opacity: 5;
 }
 
 .homepage-article:hover {
@@ -19,7 +19,7 @@
 
 .homepage-article-date {
 	opacity: 1;
-	color: var(--tertiary-color);
+	color: black;
 	font-size: 12px;
 	margin-bottom: 1em;
 }
@@ -56,3 +56,4 @@
 		width: 100%;
 	}
 }
+ */

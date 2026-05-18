@@ -1,4 +1,4 @@
-import React from "react";
+/* import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
 import "./styles/card.css";
@@ -23,3 +23,4 @@ const Card = (props) => {
 };
 
 export default Card;
+ */

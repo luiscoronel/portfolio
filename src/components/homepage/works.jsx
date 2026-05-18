@@ -1,5 +1,10 @@
 import React from "react";
 import { faBriefcase } from "@fortawesome/free-solid-svg-icons";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+	faGithub,
+	faLinkedin
+} from "@fortawesome/free-brands-svg-icons";
 
 import Card from "../common/card";
 
@@ -13,26 +18,16 @@ const Works = () => {
 				title="Work"
 				body={
 					<div className="works-body">
-						<div className="work">
-							<img
-								src="./facebook.png"
-								alt="facebook"
-								className="work-image"
-							/>
-							<div className="work-title">Facebook</div>
-							<div className="work-subtitle">
-								Software Engineer
-							</div>
-							<div className="work-duration">2019 - Present</div>
-						</div>
+						
 
 						<div className="work">
-							<img
-								src="./twitter.png"
-								alt="twitter"
-								className="work-image"
-							/>
-							<div className="work-title">Twitter</div>
+							<div className="social-icon">
+													<FontAwesomeIcon
+														icon={faGithub}
+														className="social-icon"
+													/>
+												</div>
+							<div className="work-title">GitHub</div>
 							<div className="work-subtitle">
 								Software Engineer
 							</div>

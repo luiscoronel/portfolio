@@ -1,62 +1,59 @@
 const INFO = {
 	main: {
-		title: "Reactfolio by truethari",
-		name: "Tharindu N.",
-		email: "mail@tharindu.dev",
+		title: "Portfolio",
+		name: "Luis Coronel",
+		email: "luisito024@gmail.com",
 		logo: "../logo.png",
 	},
 
 	socials: {
-		twitter: "https://twitter.com/",
-		github: "https://github.com/",
-		linkedin: "https://linkedin.com/",
-		instagram: "https://instagram.com/",
-		stackoverflow: "https://stackoverflow.com/",
-		facebook: "https://facebook.com/",
+		github: "https://github.com/luiscoronel",
+		linkedin: "https://linkedin.com/in/luis-coronel-3075544a/"
+		
 	},
 
 	homepage: {
-		title: "Full-stack web and mobile app developer, and amateur astronaut.",
+		title: "Desarrollador FullStack.",
 		description:
-			"I am a backend developer with expertise in Node.js. I have experience in building scalable, secure and reliable web applications using various frameworks and technologies. I enjoy solving complex problems and learning new skills. I am passionate about creating high-quality code that follows best practices and industry standards. I am always looking for new challenges and opportunities to grow as a developer.",
+			"Soy desarrollador FullStack orientado mas backend con experiencia en Node.js, tambien aprendiendo tecnologias frontend como React, Next entre otras. Tengo experiencia en la creación de aplicaciones web escalables, seguras y fiables utilizando diversos frameworks y tecnologías. Disfruto resolviendo problemas complejos y aprendiendo nuevas habilidades. Me apasiona crear código de alta calidad que siga las mejores prácticas y los estándares de la industria. Siempre busco nuevos retos y oportunidades para crecer como desarrollador.",
 	},
 
 	about: {
-		title: "I’m Tharindu N. I live in Sri Lanka, where I design the future.",
+		title: "Me llamo Luis Coronel.",
 		description:
-			"I've worked on a variety of projects over the years and I'm proud of the progress I've made. Many of these projects are open-source and available for others to explore and contribute to. If you're interested in any of the projects I've worked on, please feel free to check out the code and suggest any improvements or enhancements you might have in mind. Collaborating with others is a great way to learn and grow, and I'm always open to new ideas and feedback.",
+			"He trabajado en varios proyectos, desde que fui becario en la UTN FRRe, hacer pasantias en empresas. Fui becario durantes 2 años en el Grupo QuiTEx en la UTN Facultad Regional Resistencia cumpliendo funciones de administrador del Servidor de dicho grupo. Tambien he realizado instalación, configuración y mantenimiento en proyectos ecommerce. Actualmente estoy aprendiendo y trabajando con tecnologias, NodeJS, TypeScript, Express, Docker, Postgres, MongoDB.",
 	},
-
+/* 
 	articles: {
 		title: "I'm passionate about pushing the boundaries of what's possible and inspiring the next generation of innovators.",
 		description:
 			"Chronological collection of my long-form thoughts on programming, leadership, product design, and more.",
-	},
+	}, */
 
 	projects: [
 		{
-			title: "Project 1",
+			title: "Tarjetas",
 			description:
-				"Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore repellendus qui dicta nemo sit deleniti minima.",
-			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/javascript/javascript.png",
+				"Diseño Web sensillo de una pagina estática, que cuenta con una descripción de las tecnologías usadas en la página, donde permite la creación de tarjetas, con un título, descripción, he imagen del mismo, lo que permite agregar varias actividades.",
+			logo: "javascript-100.gif",
 			linkText: "View Project",
-			link: "https://github.com",
+			link: "https://github.com/luiscoronel/proyecto-1",
 		},
 
 		{
-			title: "Project 2",
+			title: "Demo Ecommerce Backend",
 			description:
-				"Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore repellendus qui dicta nemo sit deleniti minima.",
-			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/python/python.png",
-			linkText: "View Project",
-			link: "https://github.com",
+				"Proyecto ecommerce hecho con NestJS, usando tecnologias como NodeJS, TypeScript, Express, Bcrypt, Swagger",
+			logo: "python-100.gif",
+			linkText: "Proyecto Demo Ecommerce",
+			link: "https://github.com/luiscoronel/demo-ecommerce",
 		},
 
 		{
 			title: "Project 3",
 			description:
 				"Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore repellendus qui dicta nemo sit deleniti minima.",
-			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/html/html.png",
+			logo: "html-5-100.png",
 			linkText: "View Project",
 			link: "https://github.com",
 		},
@@ -68,16 +65,7 @@ const INFO = {
 			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/javascript/javascript.png",
 			linkText: "View Project",
 			link: "https://github.com",
-		},
-
-		{
-			title: "Project 5",
-			description:
-				"Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore repellendus qui dicta nemo sit deleniti minima.",
-			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/javascript/javascript.png",
-			linkText: "View Project",
-			link: "https://github.com",
-		},
+		}
 	],
 };
 
