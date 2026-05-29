@@ -3,7 +3,7 @@ const INFO = {
 		title: "Portfolio",
 		name: "Luis Coronel",
 		email: "luisito024@gmail.com",
-		logo: "../logo.png",
+		logo: "../luis-logo.png",
 	},
 
 	socials: {
