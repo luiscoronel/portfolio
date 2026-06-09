@@ -2,8 +2,7 @@ import React from "react";
 import { faBriefcase } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-	faGithub,
-	faLinkedin
+	faGithub
 } from "@fortawesome/free-brands-svg-icons";
 
 import Card from "../common/card";
